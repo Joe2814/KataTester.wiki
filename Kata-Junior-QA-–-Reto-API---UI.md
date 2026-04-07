@@ -20,9 +20,10 @@ La automatización cubre escenarios como:
 ## Tecnologías utilizadas
 
 - Java
+- Javascript
 - Playwright
 - Cucumber
-- Maven
+- Gherkin
 - Page Object Model (POM)
 
 ---
