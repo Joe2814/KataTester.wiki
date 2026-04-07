@@ -17,7 +17,7 @@ La automatización cubre escenarios como:
 
 ---
 
-## Tecnologías utilizadas
+## stack tecnológico
 
 - Java
 - Javascript
